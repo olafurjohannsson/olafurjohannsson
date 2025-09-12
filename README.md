@@ -6,4 +6,4 @@ I'm Ólafur Aron Jóhannsson, a Senior Software Engineer with a passion for all 
 - Interests: Graphics Programming, High-Performance, Neural Networks and Machine Learning.
 
 
-[CV](Ólafur_Aron_CV.pdf)
+[CV](https://olafuraron.is/olafuraron_cv.pdf)
