@@ -1,19 +1,18 @@
 ### Hi there
 
-I'm Olafur Aron Johannsson, a Systems Engineer based in Reykjavik, Iceland. 15 years building production software across aviation systems, real-time graphics, and high-performance web platforms.
+I'm Olafur Aron Johannsson, a Software Engineer and System Architect based in Reykjavik, Iceland. 15 years building production software across Aerospace, real-time graphics, and high-performance web platforms.
 
 Currently at Tern Systems, working on Polaris ATM, a next-generation Air Traffic Control system operational in Iceland and Hungary.
 
 **Open source**
 
-- [Kjarni](https://github.com/olafurjohannsson/kjarni) — Native ML inference engine in Rust. Runs encoder, decoder, and seq2seq models. C#, Go, Python and WASM bindings. CLI tool. No Python runtime, no ONNX.
-- [Kjarni Obsidian Plugin](https://github.com/olafurjohannsson/kjarni-obsidian) — Find related notes and search your vault by meaning. Runs locally, no API key.
-- [Lundi](https://github.com/olafurjohannsson/lundicpp) — Asynchronous C++20 HTTP framework built on epoll and coroutines. Header-only, no external dependencies.
+- [Kjarni](https://github.com/olafurjohannsson/kjarni) - Kjarni is a native Rust inference engine for running modern AI models locally. It implements its own compute backends and model architectures, providing a unified API across language, vision, audio and generative AI. 
+- [Lundi](https://github.com/olafurjohannsson/lundicpp) - Asynchronous C++20 HTTP framework built on epoll and coroutines. Header-only, no external dependencies.
 - Contributor to [Hugging Face Candle](https://github.com/huggingface/candle)
 
 **Research**
 
-Published at SIGUL 2024 (ACL Anthology) — ML research on low-resource language processing.
+Published at SIGUL 2024 (ACL Anthology) - ML research on low-resource language processing.
 
 **Tech**
 
