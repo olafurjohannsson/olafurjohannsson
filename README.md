@@ -1,8 +1,8 @@
 ### Hi there
 
-I'm Olafur Aron Johannsson, a Software Engineer and System Architect based in Reykjavik, Iceland. 15 years building production software across Aerospace, real-time graphics, and high-performance web platforms.
+I'm Olafur Aron, a System Engineer based in Reykjavik, Iceland. 15 years building production software across Aerospace, real-time graphics, and high-performance web platforms.
 
-Currently at Tern Systems, working on Polaris ATM, a next-generation Air Traffic Control system operational in Iceland and Hungary.
+Currently at Tern Systems, working as a System Architect on Polaris, an Air Traffic Control system operational in Iceland, Hungary and England.
 
 **Open source**
 
