@@ -14,8 +14,4 @@ Currently at Tern Systems, working on Polaris ATM, a next-generation Air Traffic
 
 Published at SIGUL 2024 (ACL Anthology) - ML research on low-resource language processing. [Paper](https://aclanthology.org/2024.sigul-1.11.pdf)
 
-**Tech**
-
-Rust, C++, C#, Python, Go, Qt/QML, OpenGL, WebGPU, WebGL, React, Next.js, PyTorch, Hugging Face Transformers
-
 [Website](https://olafuraron.is) · [Kjarni](https://kjarni.ai) · [CV](https://olafuraron.is/olafuraron_cv.pdf)
