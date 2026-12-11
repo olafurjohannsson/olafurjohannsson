@@ -12,7 +12,7 @@ Currently at Tern Systems, working on Polaris ATM, a next-generation Air Traffic
 
 **Research**
 
-Published at SIGUL 2024 (ACL Anthology) - ML research on low-resource language processing.
+Published at SIGUL 2024 (ACL Anthology) - ML research on low-resource language processing. [Paper](https://aclanthology.org/2024.sigul-1.11.pdf)
 
 **Tech**
 
